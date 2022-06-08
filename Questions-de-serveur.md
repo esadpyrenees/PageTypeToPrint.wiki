@@ -17,8 +17,12 @@ L'accronyme AMP signifie Apache + MySQL + PHP.
 - [W(AMP)](https://www.wampserver.com/) Server est dédié à Windows
 - [X(AMP)p](https://www.apachefriends.org/fr/index.html) est multiplateforme (à utiliser si les deux autres ne fonctionnent pas sur votre ordinateur) 
 
-## MAMP
+## MAMP ou Xampp?
 
-[MAMP](https://www.mamp.info/en/downloads/) est l'outil le plus simple. Il s'installe comme une application habituelle (double-clicker puis suivre les étapes), avec comme spécificité sur Windows de préférer être installé à la racine du disque dur, dans un dossier `C:\\MAMP`.
+[MAMP](https://www.mamp.info/en/downloads/) est l'outil le plus simple. Il s'installe comme une application habituelle (double-clicker sur l’installeur puis suivre les étapes), avec comme spécificité sur Windows de préférer être installé à la racine du disque dur, dans un dossier `C:\\MAMP` ou `C:\\Xampp\htdocs`. Xampp n’est guère plus compliqué à installer mais offre une interface moins simple.
 
-L'installation génère un sous-dossier nommé `htdocs` qui est destiné à stocker vos sites web locaux.
+L'installation génère un sous-dossier nommé `htdocs` qui est destiné à stocker vos sites web locaux. Sur OSX et MAMP, ce dossier est situé dans `Applications/MAMP/htdocs`, sur Windows dans `C:\\MAMP\htdocs` ou `C:\\Xampp\htdocs`. Cet emplacement est configurable dans les préférences de MAMP ou Xampp.
+
+C’est dans ce dossier qu’il convient de décompresser le code de PageTypeToPrint, afin de pouvoir le visualiser dans un navigateur web.
+
+## Une fois 
