@@ -4,6 +4,15 @@ Sur un ordinateur "domestique", on peut installer un "logiciel" qui intègre les
 
 Les outils les plus simples à utiliser sont : [MAMP](https://www.mamp.info/en/downloads/), [WAMP](https://www.wampserver.com/) et [Xampp](https://www.apachefriends.org/fr/index.html).
 
+Alternativement, si PHP est installé, dans un terminal :
+
+```sh
+cd votre/dossier/de/travail/PageTypeToPrint
+php -S localhost:8888  
+# cette commande permet d’accéder à la page web sur http://localhost:8888
+```
+
+
 ## AMP ?
 
 L'accronyme AMP signifie Apache + MySQL + PHP.
