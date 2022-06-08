@@ -21,8 +21,12 @@ L'accronyme AMP signifie Apache + MySQL + PHP.
 
 [MAMP](https://www.mamp.info/en/downloads/) est l'outil le plus simple. Il s'installe comme une application habituelle (double-clicker sur l’installeur puis suivre les étapes), avec comme spécificité sur Windows de préférer être installé à la racine du disque dur, dans un dossier `C:\\MAMP` ou `C:\\Xampp\htdocs`. Xampp n’est guère plus compliqué à installer mais offre une interface moins simple.
 
+Attention à ne pas installer MAMP Pro (inutile, et payant).
+
 L'installation génère un sous-dossier nommé `htdocs` qui est destiné à stocker vos sites web locaux. Sur OSX et MAMP, ce dossier est situé dans `Applications/MAMP/htdocs`, sur Windows dans `C:\\MAMP\htdocs` ou `C:\\Xampp\htdocs`. Cet emplacement est configurable dans les préférences de MAMP ou Xampp.
 
 C’est dans ce dossier qu’il convient de décompresser le code de PageTypeToPrint, afin de pouvoir le visualiser dans un navigateur web.
 
-## Une fois 
+## Démarrer
+
+Une fois l’application de serveur installée, il faut la démarrer : “Apache > Start” sous Xampp, “Démarrer les serveurs” avec MAMP.
