@@ -31,6 +31,4 @@ C’est dans ce dossier qu’il convient de décompresser le code de PageTypeToP
 
 Une fois l’application de serveur installée, il faut la démarrer : “Apache > Start” sous Xampp, “Démarrer les serveurs” avec MAMP.
 
-Le site devient alors accessible à l’adresse `http://localhost/PageTypeToPrint`.
-
-L’URL peut être `http://localhost:8888/PageTypeToPrint` si le **port** d’Apache est configuré sur 8888 (ce peut être le cas avec MAMP.
+Le site devient alors accessible à l’adresse `http://localhost/PageTypeToPrint` ou `http://localhost:8888/PageTypeToPrint` si le **port** d’Apache est configuré sur 8888 (c’est le cas par défaut avec MAMP).
